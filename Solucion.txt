@@ -1,0 +1,75 @@
+package Taller1;
+import java.util.Scanner;
+public class taller1Java {
+    public static void prueba() {
+        // Crear una instancia de Scanner para leer datos desde la consola
+        Scanner scanner = new Scanner(System.in);
+        // Pedir al usuario que ingrese un dato
+        System.out.print("Ingrese su nombre: ");
+        // Leer una línea de texto
+        String nombre = scanner.nextLine();
+        // Mostrar los datos ingresados
+        System.out.println("Nombre: " + nombre);
+        // Cerrar el scanner
+        scanner.close();
+    }
+    public static void ejercicio1(){
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Ingrese su primera nota: ");
+        int primeraNota = scanner.nextInt();
+
+        System.out.print("Ingrese su segunda nota: ");
+        int segundaNota = scanner.nextInt();
+
+        System.out.print("Ingrese su tercera nota: ");
+        int terceraNota = scanner.nextInt();
+
+        double promedio = (double)(primeraNota+segundaNota+terceraNota)/3;
+
+        System.out.println("El promedio es: " + promedio);
+
+        scanner.close();
+
+    }
+
+    public static void ejercicio2(){
+        // Crear una instancia de Scanner para leer datos desde la consola
+        Scanner scanner = new Scanner(System.in);
+        // Pedir al usuario que ingrese el nombre
+        System.out.print("Ingrese su nombre: ");
+        // Leer una línea de texto
+        String nombre = scanner.nextLine();
+
+        // Pedir al usuario que ingrese la edad
+        System.out.print("Ingrese su edad: ");
+        // Leer una línea de texto
+        int edad = scanner.nextInt();
+        scanner.nextLine(); // Limpiar el buffer
+
+        // Pedir al usuario que ingrese la nacionalidad
+        System.out.print("Ingrese su nacionalidad: ");
+        // Leer una línea de texto
+        String nacionalidad = scanner.nextLine();
+
+        // Pedir al usuario que ingrese la ocupación
+        System.out.print("Ingrese su ocupación: ");
+        // Leer una línea de texto
+        String ocupacion = scanner.nextLine();
+
+        // Pedir al usuario que ingrese el salario mensuals
+        System.out.print("Ingrese su salario mensual: ");
+        // Leer una línea de texto
+        int salario = scanner.nextInt();
+
+
+        double yearBorn = 2025-edad;
+
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Nacionalidad: " + nacionalidad);
+        System.out.println("Ocupación: " + ocupacion);
+        System.out.println("Salario mensual: $" + salario);
+        System.out.println("Año de nacimiento: " + yearBorn);
+
+    }
+}
